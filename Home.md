@@ -1,28 +1,31 @@
 # Thursday Morning Methods Workshop
 
-Welcome to the **Thursday Morning Methods Workshop** wiki!  
+The Thursday Morning Methods Workshop is a weekly gathering focused on practical methods training for graduate students and faculty.  
 
-This weekly gathering provides a collaborative space to learn, share, and practice research methods across disciplines.
-
----
-
-## 📌 Purpose
-- Create an informal, supportive environment for skill development  
-- Share best practices for coding, analysis, and reproducible research  
-- Build a community of practice around methods and tools  
-
-**When:** Every Thursday, 9:00–10:30 AM  
+**When:** Thursdays, 9:30 – 11:00 AM  
 **Where:** [Insert room / Zoom link]  
-**Who:** Open to all students, faculty, and researchers  
+**Who:** Open to anyone interested in research methods
 
 ---
 
-## 🗂 Typical Format
-1. **Announcements (5 min)** – relevant news, papers, or calls  
-2. **Main Presentation (30–40 min)** – short talk, demo, or tutorial  
-3. **Hands-on Session (30–40 min)** – collaborative problem-solving, code walkthroughs  
-4. **Wrap-Up (10 min)** – open floor for discussion and planning  
+## Purpose
+The goal of this workshop is to provide hands-on, digestible training in research methods through presentations and discussion. Presenters share projects—either published work or research in progress—with a focus on the methods used.  
 
 ---
 
-➡ See the [Schedule](Schedule) page for upcoming sessions.
+## Format
+Each session includes:
+1. Brief talk and presentation of a project  
+2. Emphasis on the method:  
+   - Why the method was chosen  
+   - Key considerations in applying it  
+   - How it was deployed  
+   - How data were analyzed  
+3. Open discussion with participants
+
+---
+
+## Examples
+- Presenting a hierarchical time series study: focusing on grouping and seasonality decisions  
+- An eye-tracking project: what eye tracking can and cannot detect, and approaches to analyzing the data  
+- Conducting focus group interviews: design, execution, and interpretation
